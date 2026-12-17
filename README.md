@@ -80,14 +80,19 @@ A title is given only if it beats the second best title by at least 0.02. Otherw
 
 Three shelf photos, with 29 books and 13 regions that are not books:
 
-| Method | Books found |
-|---|---|
-| Letter by letter | 13 / 29 (45%) |
-| Catalogue guided | 20 / 29 (69%) |
+| Photo | Books | Letter by letter | Catalogue guided | True title ranked first | Wrong titles | Non-books rejected |
+|---|---|---|---|---|---|---|
+| IMG_9468 | 14 | 10 | 13 | 13 | 0 | 8/8 |
+| IMG_9486 | 7 | 1 | 4 | 6 | 0 | 2/2 |
+| IMG_9489 | 8 | 2 | 3 | 5 | 0 | 3/3 |
+| **Total** | **29** | **13 (45%)** | **20 (69%)** | **24 (83%)** | **0** | **13/13** |
 
-With catalogue-guided matching, the true title is ranked first for 24 of 29 books, no wrong title is given,
-and all 13 non-book regions get "no book". Most missed books have very narrow fonts, or the first and second
-titles have almost the same cost.
+- Catalogue-guided matching names **20 of 29** books correctly, against 13 for letter by letter.
+- For **24 of 29** books the true title is ranked first in the whole catalogue. In 4 of them the second title
+  is too close (lead below 0.02), so the method says "no book" instead of taking a risk.
+- **No wrong title** is ever given, and all 13 non-book regions get "no book".
+
+Most missed books have very narrow fonts, where most letters are read as l, t or f.
 
 ## Repository structure
 
@@ -102,8 +107,9 @@ titles have almost the same cost.
 ├── figures/                    # figures used in this README
 ├── report/
 │   └── EE475_report.pdf
-└── presentation/
-    └── EE475_presentation.pptx
+├── presentation/
+│   └── EE475_presentation.pptx
+└── LICENSE
 ```
 
 ## How to run
@@ -136,3 +142,5 @@ spine_ocr        % runs term_project.m first, then reading and matching
 
 Hüseyin Miraç Sözen (spine segmentation) and Ömer Yasin Çur (text recognition and catalogue matching),
 Boğaziçi University, Electrical and Electronics Engineering.
+
+Released under the MIT License (see LICENSE).
