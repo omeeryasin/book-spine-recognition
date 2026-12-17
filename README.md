@@ -4,7 +4,7 @@ Which books are on this shelf? This project answers that from a single photo of 
 book spine, reads the text on it and matches it to a catalogue of titles. It uses only classical image
 processing, with no training data.
 
-*A term project for EE 475 Introduction to Image Processing, Boğaziçi University, 2026-2027 Fall.*
+*A term project for EE 475 Introduction to Image Processing, Boğaziçi University, Fall 2026.*
 
 <p align="center"><img src="figures/final_spines.jpg" width="80%" alt="Spine regions found on IMG_9468"></p>
 
